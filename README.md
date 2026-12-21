@@ -45,7 +45,7 @@ The application has not yet been optimized for mobile and tablet web browsers.
 
 ## Live Application
 
-The Vercel deployment link will be available after deployment.
+[Play FrameGuess](https://frame-guess.vercel.app)
 
 ## Developer Manual
 
