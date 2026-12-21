@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>FrameGuess - The Movie Challenge</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="game.js"></script>
+
+</head>
+
+
+<body>
+
+    <header class="bar">
+        <h1>FRAMEGUESS</h1>
+        <p>The Ultimate Movie Challenge</p>
+    </header>
+
+
+    <nav id="main-nav">
+        <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Help.html">Help</a></li>
+            <li><a href="Leaderboard.html">Leaderboard</a></li>
+        </ul>
+    </nav>
+
+
+
+    <div id="hero">
+
+        <h3>THE DAILY MOVIE CHALLENGE</h3>
+
+        <h1>Every Frame Tells a Story.</h1>
+        <p>Think you know cinema? Prove it, one clue at a time.</p>
+
+    </div>
+
+
+    <div id="game-stats">
+
+        <div class="stat-box">
+            <h3>ROUND</h3>
+            <h2 id="round">1 / 5</h2>
+        </div>
+
+        <div class="stat-box">
+            <h3>SCORE</h3>
+            <h2 id="score">0</h2>
+        </div>
+
+        <div class="stat-box">
+            <h3>HINTS LEFT</h3>
+            <h2 id="hintsLeft">3</h2>
+        </div>
+
+    </div>
+
+
+
+    <div id="main-container">
+
+        <div id="movie-poster">
+
+            <h3>MYSTERY FILM</h3>
+            <h1 id="moviePoster">?</h1>
+
+            <p>Can you identify the movie?</p>
+
+        </div>
+
+
+        <div id="content-area">
+
+            <h2>Identify the Mystery Film</h2>
+
+
+            <div class="content-box">
+                <h3>CLUE 01 - RELEASE YEAR</h3>
+                <p id="yearClue">Waiting for movie...</p>
+            </div>
+
+            <div class="content-box">
+                <h3>CLUE 02 - GENRE</h3>
+                <p id="genreClue">Locked</p>
+            </div>
+
+            <div class="content-box">
+                <h3>CLUE 03 - CAST</h3>
+                <p id="castClue">Locked</p>
+            </div>
+
+            <div class="content-box">
+                <h3>CLUE 04 - PLOT</h3>
+                <p id="plotClue">Locked</p>
+            </div>
+
+
+
+            <form id="guess-form">
+
+                <label for="movieGuess">Your Guess</label>
+                <br>
+
+                <input type="text" id="movieGuess" placeholder="Enter movie title..." required>
+
+                <button type="submit">Lock In Guess</button>
+
+            </form>
+
+
+            <button type="button" id="nextHint">
+                Reveal Next Clue
+            </button>
+
+            <p id="feedback"></p>
+
+            <button type="button" id="nextRound">
+                 Next Round
+            </button>
+            <div id="save-score" style="display: none;">
+
+            <h2>Challenge Complete!</h2>
+
+            <p>Submit your score to the leaderboard.</p>
+
+            <form id="score-form">
+
+            <label for="username">Username</label>
+
+            <input type="text" id="username" required>
+
+            <button type="submit">Save Score</button>
+
+            </form>
+
+            <p id="saveFeedback"></p>
+
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <div id="bottom-section">
+
+        <h2>Ready to claim the top spot?</h2>
+
+        <p>Compete with other movie fans and climb the rankings.</p>
+
+        <a href="Leaderboard.html">View Leaderboard</a>
+
+    </div>
+
+
+    <footer class="bar">
+
+        <p>FrameGuess | Powered by TMDB</p>
+        <p>INST377 Final Project</p>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+
+
+<html>
+
+<head>
+
+    <title>FrameGuess - Leaderboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="leaderboard.js"></script>
+
+</head>
+
+
+<body>
+
+    <header class="bar">
+        <h1>FRAMEGUESS</h1>
+        <p>The Ultimate Movie Challenge</p>
+    </header>
+
+
+    <nav id="main-nav">
+        <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Help.html">Help</a></li>
+            <li><a href="Leaderboard.html">Leaderboard</a></li>
+        </ul>
+    </nav>
+
+
+
+    <div id="hero">
+
+        <h3>THE HALL OF FAME</h3>
+
+        <h1>Legends of the Silver Screen.</h1>
+
+        <p>See how you rank against other movie enthusiasts.</p>
+
+    </div>
+
+
+
+    <div id="game-stats">
+
+        <div class="stat-box">
+            <h3>TOTAL ENTRIES</h3>
+            <h2 id="totalPlayers">0</h2>
+        </div>
+
+        <div class="stat-box">
+            <h3>HIGHEST SCORE</h3>
+            <h2 id="highestScore">0</h2>
+        </div>
+
+        <div class="stat-box">
+            <h3>AVERAGE SCORE</h3>
+            <h2 id="averageScore">0</h2>
+        </div>
+
+    </div>
+
+
+
+    <div class="about-container">
+
+        <div class="content-box">
+
+            <h2>Player Rankings</h2>
+
+            <p>The highest scoring players in FrameGuess.</p>
+
+
+            <table id="leaderboard-table">
+
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Player</th>
+                        <th>Score</th>
+                    </tr>
+                </thead>
+
+                <tbody id="leaderboardBody">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+
+        <div class="content-box">
+
+            <h2>Score Breakdown</h2>
+
+            <p>Compare the performance of our top players.</p>
+
+            <canvas id="scoreChart"></canvas>
+
+        </div>
+
+    </div>
+
+
+
+    <div id="bottom-section">
+
+        <h2>Your Name Belongs Here.</h2>
+
+        <p>Complete the challenge and earn your place on the leaderboard.</p>
+
+        <a href="Home.html">Play FrameGuess</a>
+
+    </div>
+
+
+    <footer class="bar">
+
+        <p>FrameGuess | Powered by TMDB</p>
+
+        <p>INST377 Final Project</p>
+
+    </footer>
+
+</body>
+
+</html>
